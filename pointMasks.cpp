@@ -62,7 +62,7 @@ void mouseCallback(int event, int x, int y, int flags, void *) {
 }
 
 int main() {
-    cv::VideoCapture cap("../vid1.mp4");
+    cv::VideoCapture cap(0);
 
     if (!cap.isOpened()) {
         std::cerr << "Failed" << std::endl;
@@ -226,7 +226,7 @@ int main() {
 
         cv::imshow("LED", img);
 
-        int key = cv::waitKey(0);
+        int key = cv::waitKey(1);
         if (key == 27) break;
     }
 
